@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Mapas</string>
+    <string name="estandar">Estandar</string>
+    <string name="sat_lite">Satélite</string>
+    <string name="h_brido">Híbrida</string>
+    <string name="l_nea">Ruta</string>
+    <string name="abrir_en_google_maps">Abrir con Google Maps</string>
+</resources>

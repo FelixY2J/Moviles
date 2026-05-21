@@ -1,0 +1,66 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- MAPA -->
+    <fragment
+        android:id="@+id/map"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginRight="20dp"
+        android:layout_marginBottom="70dp"
+        android:background="@drawable/bg_redondeado"
+        android:padding="5dp">
+
+        <Button
+            android:id="@+id/btnNormal"
+            android:layout_width="120dp"
+            android:layout_height="55dp"
+            android:text="@string/estandar"/>
+
+        <Button
+            android:id="@+id/btnSatelite"
+            android:layout_width="120dp"
+            android:layout_height="55dp"
+            android:text="@string/sat_lite"/>
+
+        <Button
+            android:id="@+id/btnHibrido"
+            android:layout_width="120dp"
+            android:layout_height="55dp"
+            android:text="@string/h_brido"/>
+
+        <Button
+            android:id="@+id/btnRutaMaps"
+            android:layout_width="120dp"
+            android:layout_height="55dp"
+            android:text="Maps (corta)"/>
+
+        <Button
+            android:id="@+id/btnRutaApp"
+            android:layout_width="120dp"
+            android:layout_height="55dp"
+            android:text="Dibujar Ruta"/>
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnAbrirMaps"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/abrir_en_google_maps"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="20dp"
+        android:layout_marginBottom="20dp"
+        android:visibility="gone"/>
+
+</RelativeLayout>

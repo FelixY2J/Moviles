@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <style name="ThemeOverlay.AppCompat.Light" parent="ThemeOverlay.AppCompat">
+    <item name="android:textColorPrimary">@color/black</item>
+    <item name="android:textColorSecondary">@color/black</item>
+    <item name="android:colorControlNormal">@color/black</item>
+</style>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "73479839849",
+    "project_id": "alarmas-d9160",
+    "storage_bucket": "alarmas-d9160.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:73479839849:android:69d99d558499f3aebd02f8",
+        "android_client_info": {
+          "package_name": "com.example.alarmas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9JShtw90M4wyb09N5txu1bgx1466cGNo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

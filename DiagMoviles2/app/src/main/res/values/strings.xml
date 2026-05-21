@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">DiagMoviles2</string>
+    <string name="leyenda">Inventario de tienda departamental</string>
+    <string name="txtInicio">Inicio</string>
+    <string name="txtRegresar">Regresar</string>
+    <string name="txtGuardar">Guardar</string>
+    <string name="txtSalir">Salir</string>
+    <string name="txtBienvenida">Bienvenido al gestor de inventario</string>
+    <string name="txtVer">Ver inventario</string>
+    <string name="txtAgregar">Agregar artículo</string>
+    <string name="txtEditar">Editar artículo</string>
+    <string name="txtEliminar">Eliminar artículo</string>
+    <string name="txtNombreArtículo">¿Cuál es el nombre del artículo?</string>
+    <string name="txtIdArtículo">Cuál es el ID del artículo</string>
+    <string name="txtStockArtículo">Cuál es el stock del artículo</string>
+</resources>
